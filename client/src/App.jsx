@@ -1,16 +1,21 @@
 // src/App.jsx
-import React from 'react';
-import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
-import Login from './pages/Login';
-import Register from './pages/Register';
-import Dashboard from './pages/Dashboard';
-import ForgotPassword from './pages/ForgotPassword';
-import ResetPassword from './pages/ResetPassword';
-import Unauthorized from './pages/Unauthorized'; // 🔁 create this simple component
-import AdminDashboard from './pages/AdminDashboard'; // 🔁 optional if different
-import UserDashboard from './pages/UserDashboard';   // 🔁 optional if different
+import React from "react";
+import {
+  BrowserRouter as Router,
+  Routes,
+  Route,
+  Navigate,
+} from "react-router-dom";
+import Login from "./pages/Login";
+import Register from "./pages/Register";
+import Dashboard from "./pages/Dashboard";
+import ForgotPassword from "./pages/ForgotPassword";
+import ResetPassword from "./pages/ResetPassword";
+import Unauthorized from "./pages/Unauthorized";
+import AdminDashboard from "./pages/AdminDashboard";
+import UserDashboard from "./pages/UserDashboard";
 
-import { ProtectedRoute, PublicRoute } from './routes/RouteGuards';
+import { ProtectedRoute, PublicRoute } from "./routes/RouteGuards";
 
 const App = () => {
   return (
